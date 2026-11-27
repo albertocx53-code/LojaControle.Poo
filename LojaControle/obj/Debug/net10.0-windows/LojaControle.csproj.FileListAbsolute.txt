@@ -1,0 +1,15 @@
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\bin\Debug\net10.0-windows\LojaControle.exe
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\bin\Debug\net10.0-windows\LojaControle.deps.json
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\bin\Debug\net10.0-windows\LojaControle.runtimeconfig.json
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\bin\Debug\net10.0-windows\LojaControle.dll
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\bin\Debug\net10.0-windows\LojaControle.pdb
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.AssemblyInfoInputs.cache
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.AssemblyInfo.cs
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.dll
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\refint\LojaControle.dll
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.pdb
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaControle.genruntimeconfig.cache
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\ref\LojaControle.dll
+C:\Users\Pichau\Downloads\LojaControle\LojaControle\obj\Debug\net10.0-windows\LojaCont.1BB49575.Up2Date
